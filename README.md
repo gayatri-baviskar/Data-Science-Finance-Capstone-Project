@@ -1,5 +1,5 @@
-# Data-Science-Finance-Capstone-Project
-End-to-end finance data analysis project with visualizations, correlation analysis, and risk insights for major U.S. bank stocks.
+# 📈 Finance Data Analysis Capstone Project  
+
 ## 🔍 Overview  
 This project analyzes stock data for major U.S. banks to uncover trends, correlations, and financial patterns. We use **Python, Pandas, Seaborn, Matplotlib, and Plotly** to visualize stock prices, returns, and risk factors over time.  
 
